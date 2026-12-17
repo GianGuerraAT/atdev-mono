@@ -1,0 +1,11 @@
+repos/*/code/
+.env
+*.env
+
+repos/*/.codegraph/
+
+# Enlaces (junctions) locales: se recrean con atdev-proyecto
+projects/*/repos/*
+!projects/*/repos/.gitkeep
+.claude/skills
+.agents/skills
